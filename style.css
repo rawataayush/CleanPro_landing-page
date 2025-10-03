@@ -1,11 +1,85 @@
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-html, body{
+html,
+body {
     height: 100%;
     width: 100%;
+    font-family: sans-serif;
+    background: linear-gradient(to top right, #9FBDC7, #F6E0CE);
 }
 
+header {
+    height: 5vh;
+    /* background-color: #564b4b; */
+    padding: 30px 30px;
+    color: #222;
+}
+
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+nav #logo {
+    display: flex;
+}
+
+#logo span {
+    color: #fff;
+}
+
+nav svg {
+    height: 40px;
+}
+
+#links a {
+    text-decoration: none;
+    color: #222;
+    font-size: 22px;
+    padding-right: 35px;
+}
+
+#links svg {
+    fill: #616060;
+    height: 24px;
+}
+
+#service {
+    position: absolute;
+    left: 39.5%;
+}
+
+#pricing {
+    position: absolute;
+    left: 52%;
+}
+
+#get-app {
+    border: 2px solid #000;
+    border-radius: 15px;
+    padding: 5px 20px;
+    margin-right: 20px;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#get-app>img {
+    height: 40px;
+}
+
+main {
+    height: 90vh;
+    width: 100%;
+    background-image: url(Floating_shirt.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
